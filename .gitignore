@@ -1,0 +1,12 @@
+global.json
+.DS_Store
+Thumbs.db
+.idea/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+packages/
+*.nupkg
+appsettings.Development.json
+appsettings.local.json
